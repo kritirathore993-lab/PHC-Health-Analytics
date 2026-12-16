@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PHC Health Analytics | Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body><aside class="sidebar"><div class="brand"><span class="brandmark">✚</span><div><b>PHC Analytics</b><small>Primary Health Centre</small></div></div>
+<nav><a class="active" href="#overview">▦ Overview</a><a href="#trends">⌁ Health Trends</a><a href="#insights">✧ AI Insights</a><a href="#data">▤ Data Records</a><a href="#about">ⓘ About Project</a></nav>
+<div class="side-note">DEMO ENVIRONMENT<br><small>Uses synthetic, non-identifiable data</small></div></aside>
+<main><header><div><p class="eyebrow">PRIMARY HEALTH CENTRE / ANALYTICS</p><h1>Health Data Dashboard</h1><p class="muted">A data-driven overview to support PHC administration.</p></div><div class="header-right"><span class="live-dot"></span> Demo data <button id="downloadCsv" class="outline">Export CSV ↓</button></div></header>
+<section class="filters"><label>From date<input type="date" id="fromDate" value="2026-01-01"></label><label>To date<input type="date" id="toDate" value="2026-12-31"></label><label>Condition<select id="condition"><option value="All">All conditions</option></select></label><label>Village<select id="village"><option value="All">All villages</option></select></label><button id="reset" class="primary">Apply / Reset</button></section>
+<section id="overview" class="kpis">
+<div class="kpi"><span>Total visits</span><strong id="totalVisits">—</strong><small>Filtered records</small></div>
+<div class="kpi"><span>Average patient age</span><strong id="avgAge">—</strong><small>Years</small></div>
+<div class="kpi"><span>Medicine availability</span><strong id="medicineRate">—</strong><small>Among records marked required</small></div>
+<div class="kpi"><span>Vaccination due</span><strong id="vaccinationDue">—</strong><small>Records marked due</small></div>
+</section>
+<section id="trends" class="grid">
+<article class="panel wide"><div class="panel-head"><div><h2>Monthly patient visits</h2><p>Visit count by month</p></div><span class="tag">TREND</span></div><canvas id="monthlyChart" height="110"></canvas></article>
+<article class="panel"><div class="panel-head"><div><h2>Condition distribution</h2><p>Visits by condition category</p></div><span class="tag">MIX</span></div><div id="conditionBars" class="bars"></div></article>
+<article class="panel"><div class="panel-head"><div><h2>Visit type</h2><p>New vs follow-up</p></div><span class="tag">SPLIT</span></div><div class="donut-wrap"><div id="donut" class="donut"><div><b id="newPct">—</b><small>New visits</small></div></div><div class="legend"><span><i class="dot blue"></i>New</span><span><i class="dot teal"></i>Follow-up</span></div></div></article>
+</section>
+<section id="insights" class="panel insights"><div class="panel-head"><div><h2>AI-assisted administrative insights</h2><p>Transparent rule-based observations from the selected demo records.</p></div><span class="tag purple">ASSISTED ANALYSIS</span></div><div id="insightList" class="insight-list"></div><p class="disclaimer">These are descriptive prompts for administrative review only. They are not medical advice, diagnoses, outbreak alerts or predictions. Validate findings with qualified health personnel and official records.</p></section>
+<section id="data" class="panel"><div class="panel-head"><div><h2>Recent visit records</h2><p>Fictional sample data; no patient names or contact details.</p></div><span id="recordCount" class="tag">0 RECORDS</span></div><div class="table-wrap"><table><thead><tr><th>Visit ID</th><th>Date</th><th>Age</th><th>Gender</th><th>Village</th><th>Condition</th><th>Visit type</th><th>Medicine</th></tr></thead><tbody id="recordsTable"></tbody></table></div></section>
+<section id="about" class="about"><div><h2>About this project</h2><p>An academic prototype demonstrating how structured PHC visit data can be organised, filtered and summarised to support routine administrative monitoring.</p></div><div class="about-chip">Excel · Power BI · Web Analytics · AI-assisted summaries</div></section>
+<footer>PHC Health Data Analytics Prototype · Synthetic demonstration dataset · 2026</footer></main><script src="data.js"></script><script src="app.js"></script></body></html>

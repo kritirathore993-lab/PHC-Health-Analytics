@@ -1,0 +1,21 @@
+POWER BI BUILD CHECKLIST
+1. Open Power BI Desktop.
+2. Home > Get data > Excel workbook.
+3. Select dataset/phc_sample_data.xlsx.
+4. Select Patient_Visits and Load.
+5. Create visuals:
+   - Card: Count of Visit_ID (Total Visits)
+   - Card: Average of Age (Average Age)
+   - Card: Count of Visit_ID with Vaccination_Status = Due (Vaccination Due)
+   - Line chart: Visit_Date on X-axis; Count of Visit_ID on Y-axis
+   - Bar chart: Condition_Category on axis; Count of Visit_ID as values
+   - Donut chart: Visit_Type and Count of Visit_ID
+   - Slicers: Village, Visit_Date, Condition_Category
+6. Medicine availability measure (optional DAX):
+   Medicine Availability % =
+   DIVIDE(
+     CALCULATE(COUNTROWS(Patient_Visits), Patient_Visits[Medicine_Required] = "Yes", Patient_Visits[Medicine_Available] = "Yes"),
+     CALCULATE(COUNTROWS(Patient_Visits), Patient_Visits[Medicine_Required] = "Yes")
+   )
+7. Save as powerbi/PHC_Dashboard.pbix.
+8. Capture a screenshot of the report and save it in screenshots/.

@@ -1,0 +1,241 @@
+Visit_ID,Visit_Date,Age,Gender,Village,Condition_Category,Visit_Type,Medicine_Required,Medicine_Available,Vaccination_Status
+PHC-0052,2026-01-03,14,Male,Village B,Skin Infection,New,No,Yes,Up to date
+PHC-0225,2026-01-03,21,Female,Village D,Skin Infection,Follow-up,Yes,Yes,Due
+PHC-0146,2026-01-04,56,Female,Village D,Diabetes,New,No,Yes,Not applicable
+PHC-0206,2026-01-12,51,Male,Village B,Fever,New,No,Yes,Due
+PHC-0128,2026-01-14,46,Male,Village B,Fever,Follow-up,Yes,Yes,Up to date
+PHC-0193,2026-01-14,74,Female,Village E,Respiratory Infection,New,Yes,Yes,Due
+PHC-0107,2026-01-15,8,Female,Village C,Fever,Follow-up,Yes,Yes,Due
+PHC-0002,2026-01-16,30,Male,Village A,Fever,New,No,Yes,Not applicable
+PHC-0141,2026-01-16,68,Female,Village D,Fever,Follow-up,No,Yes,Due
+PHC-0115,2026-01-18,17,Female,Village C,Hypertension,Follow-up,No,Yes,Up to date
+PHC-0044,2026-01-20,56,Female,Village C,Fever,Follow-up,Yes,Yes,Not applicable
+PHC-0147,2026-01-22,59,Male,Village C,Diabetes,Follow-up,No,Yes,Due
+PHC-0113,2026-01-26,64,Male,Village C,Skin Infection,New,No,Yes,Up to date
+PHC-0204,2026-01-26,50,Male,Village D,Respiratory Infection,New,Yes,Yes,Not applicable
+PHC-0170,2026-01-28,48,Female,Village A,Respiratory Infection,Follow-up,Yes,Yes,Up to date
+PHC-0027,2026-01-30,70,Female,Village C,Hypertension,New,Yes,Yes,Not applicable
+PHC-0020,2026-01-31,5,Male,Village A,Respiratory Infection,New,No,Yes,Up to date
+PHC-0131,2026-02-01,52,Female,Village A,Skin Infection,Follow-up,No,Yes,Up to date
+PHC-0019,2026-02-02,76,Male,Village E,Respiratory Infection,New,Yes,Yes,Not applicable
+PHC-0179,2026-02-02,59,Female,Village B,Diarrhoea,New,Yes,No,Due
+PHC-0086,2026-02-06,34,Male,Village E,Diarrhoea,New,No,Yes,Up to date
+PHC-0024,2026-02-08,71,Female,Village E,Diabetes,New,Yes,No,Up to date
+PHC-0150,2026-02-09,15,Male,Village B,Diabetes,Follow-up,No,Yes,Not applicable
+PHC-0163,2026-02-09,13,Male,Village E,Respiratory Infection,New,No,No,Not applicable
+PHC-0143,2026-02-11,85,Female,Village E,Respiratory Infection,Follow-up,No,Yes,Not applicable
+PHC-0237,2026-02-11,68,Male,Village A,Diabetes,New,Yes,Yes,Not applicable
+PHC-0036,2026-02-17,36,Female,Village C,Hypertension,New,No,Yes,Due
+PHC-0123,2026-02-20,79,Female,Village C,Anaemia,New,No,Yes,Due
+PHC-0032,2026-02-21,28,Male,Village B,Fever,Follow-up,Yes,No,Due
+PHC-0039,2026-02-22,72,Male,Village D,Respiratory Infection,New,Yes,Yes,Up to date
+PHC-0168,2026-02-22,67,Male,Village C,Diarrhoea,New,Yes,Yes,Not applicable
+PHC-0023,2026-02-25,25,Male,Village B,Respiratory Infection,Follow-up,Yes,Yes,Up to date
+PHC-0041,2026-02-25,5,Male,Village B,Respiratory Infection,New,No,Yes,Up to date
+PHC-0216,2026-02-26,57,Female,Village B,Fever,Follow-up,Yes,Yes,Not applicable
+PHC-0144,2026-02-28,15,Female,Village E,Respiratory Infection,Follow-up,No,Yes,Due
+PHC-0082,2026-03-02,54,Male,Village E,Hypertension,New,No,Yes,Due
+PHC-0077,2026-03-03,24,Female,Village D,Diarrhoea,Follow-up,No,No,Up to date
+PHC-0053,2026-03-04,60,Male,Village E,Diabetes,Follow-up,No,Yes,Not applicable
+PHC-0125,2026-03-04,59,Female,Village B,Skin Infection,New,Yes,Yes,Up to date
+PHC-0005,2026-03-05,49,Female,Village C,Skin Infection,Follow-up,Yes,Yes,Up to date
+PHC-0196,2026-03-05,39,Female,Village C,Diabetes,New,No,No,Not applicable
+PHC-0017,2026-03-06,61,Male,Village B,Fever,Follow-up,No,No,Not applicable
+PHC-0126,2026-03-06,27,Female,Village E,Anaemia,New,Yes,Yes,Up to date
+PHC-0129,2026-03-06,68,Female,Village A,Diarrhoea,Follow-up,No,Yes,Not applicable
+PHC-0164,2026-03-09,20,Female,Village E,Hypertension,New,No,Yes,Due
+PHC-0034,2026-03-10,14,Male,Village B,Respiratory Infection,Follow-up,No,Yes,Not applicable
+PHC-0122,2026-03-11,48,Male,Village E,Respiratory Infection,Follow-up,Yes,No,Not applicable
+PHC-0121,2026-03-13,5,Female,Village D,Fever,New,Yes,Yes,Not applicable
+PHC-0212,2026-03-13,79,Female,Village D,Respiratory Infection,Follow-up,No,Yes,Not applicable
+PHC-0160,2026-03-14,40,Male,Village D,Skin Infection,New,Yes,Yes,Due
+PHC-0109,2026-03-15,82,Female,Village C,Respiratory Infection,New,No,No,Not applicable
+PHC-0151,2026-03-17,19,Female,Village B,Respiratory Infection,New,Yes,Yes,Not applicable
+PHC-0169,2026-03-17,12,Male,Village B,Anaemia,Follow-up,No,No,Due
+PHC-0057,2026-03-20,9,Female,Village C,Diarrhoea,Follow-up,No,Yes,Due
+PHC-0070,2026-03-20,67,Male,Village C,Diabetes,Follow-up,No,Yes,Not applicable
+PHC-0104,2026-03-21,34,Female,Village D,Fever,New,No,Yes,Not applicable
+PHC-0186,2026-03-23,19,Male,Village D,Skin Infection,New,Yes,Yes,Not applicable
+PHC-0167,2026-03-24,78,Female,Village C,Anaemia,New,No,No,Not applicable
+PHC-0007,2026-03-25,27,Male,Village A,Respiratory Infection,New,Yes,Yes,Due
+PHC-0230,2026-03-25,83,Female,Village B,Diarrhoea,New,No,Yes,Not applicable
+PHC-0025,2026-03-27,62,Female,Village D,Diabetes,New,Yes,Yes,Due
+PHC-0066,2026-03-27,15,Male,Village B,Hypertension,Follow-up,Yes,Yes,Due
+PHC-0062,2026-04-04,49,Female,Village D,Fever,Follow-up,No,Yes,Due
+PHC-0232,2026-04-05,62,Female,Village B,Skin Infection,New,No,Yes,Due
+PHC-0101,2026-04-07,31,Male,Village B,Skin Infection,Follow-up,Yes,Yes,Due
+PHC-0045,2026-04-08,56,Female,Village E,Respiratory Infection,New,No,Yes,Not applicable
+PHC-0231,2026-04-09,82,Male,Village D,Fever,Follow-up,Yes,Yes,Up to date
+PHC-0166,2026-04-10,74,Other,Village D,Respiratory Infection,Follow-up,No,Yes,Due
+PHC-0018,2026-04-13,52,Other,Village C,Diarrhoea,Follow-up,No,Yes,Up to date
+PHC-0238,2026-04-14,20,Female,Village E,Hypertension,Follow-up,Yes,Yes,Not applicable
+PHC-0138,2026-04-19,62,Female,Village A,Fever,Follow-up,No,Yes,Due
+PHC-0049,2026-04-20,22,Male,Village C,Diabetes,Follow-up,Yes,Yes,Up to date
+PHC-0042,2026-04-25,25,Female,Village C,Fever,New,No,Yes,Not applicable
+PHC-0224,2026-04-26,7,Female,Village C,Hypertension,Follow-up,Yes,Yes,Up to date
+PHC-0006,2026-04-27,11,Male,Village A,Anaemia,Follow-up,No,Yes,Due
+PHC-0056,2026-05-01,41,Male,Village A,Respiratory Infection,New,Yes,Yes,Not applicable
+PHC-0124,2026-05-01,13,Other,Village C,Anaemia,Follow-up,Yes,Yes,Up to date
+PHC-0234,2026-05-01,16,Female,Village B,Fever,Follow-up,No,Yes,Not applicable
+PHC-0165,2026-05-02,79,Female,Village D,Skin Infection,New,Yes,Yes,Due
+PHC-0173,2026-05-02,7,Female,Village E,Respiratory Infection,Follow-up,Yes,Yes,Due
+PHC-0096,2026-05-03,40,Male,Village E,Diarrhoea,Follow-up,Yes,Yes,Up to date
+PHC-0149,2026-05-05,52,Male,Village D,Diabetes,Follow-up,No,Yes,Up to date
+PHC-0177,2026-05-10,46,Male,Village C,Diarrhoea,New,Yes,Yes,Not applicable
+PHC-0073,2026-05-13,77,Male,Village C,Respiratory Infection,New,Yes,Yes,Not applicable
+PHC-0014,2026-05-15,23,Male,Village A,Skin Infection,Follow-up,Yes,Yes,Up to date
+PHC-0026,2026-05-16,59,Female,Village E,Skin Infection,Follow-up,Yes,Yes,Up to date
+PHC-0200,2026-05-16,74,Female,Village A,Hypertension,Follow-up,No,Yes,Due
+PHC-0095,2026-05-17,37,Female,Village D,Hypertension,New,Yes,No,Not applicable
+PHC-0233,2026-05-17,39,Male,Village E,Skin Infection,New,No,Yes,Not applicable
+PHC-0008,2026-05-19,82,Male,Village B,Skin Infection,Follow-up,Yes,Yes,Up to date
+PHC-0223,2026-05-19,35,Female,Village E,Skin Infection,New,Yes,Yes,Not applicable
+PHC-0221,2026-05-21,74,Male,Village D,Respiratory Infection,Follow-up,No,No,Up to date
+PHC-0003,2026-05-23,1,Male,Village B,Anaemia,Follow-up,No,Yes,Up to date
+PHC-0063,2026-05-23,54,Female,Village A,Diarrhoea,Follow-up,Yes,Yes,Up to date
+PHC-0033,2026-05-26,70,Male,Village E,Fever,New,No,No,Up to date
+PHC-0197,2026-05-26,33,Female,Village E,Anaemia,Follow-up,Yes,Yes,Not applicable
+PHC-0106,2026-05-28,12,Female,Village A,Skin Infection,New,No,Yes,Due
+PHC-0148,2026-05-29,3,Male,Village B,Fever,Follow-up,No,Yes,Up to date
+PHC-0222,2026-05-29,11,Female,Village D,Fever,Follow-up,No,Yes,Not applicable
+PHC-0228,2026-05-29,2,Female,Village E,Anaemia,New,No,Yes,Not applicable
+PHC-0133,2026-05-31,78,Female,Village A,Diabetes,New,No,Yes,Up to date
+PHC-0047,2026-06-01,25,Female,Village D,Hypertension,New,No,Yes,Up to date
+PHC-0078,2026-06-01,23,Female,Village E,Respiratory Infection,New,No,Yes,Up to date
+PHC-0112,2026-06-01,38,Female,Village D,Skin Infection,Follow-up,Yes,Yes,Not applicable
+PHC-0117,2026-06-01,44,Male,Village D,Diarrhoea,New,Yes,Yes,Up to date
+PHC-0235,2026-06-01,29,Female,Village B,Respiratory Infection,Follow-up,Yes,Yes,Not applicable
+PHC-0059,2026-06-02,54,Male,Village E,Diarrhoea,New,No,Yes,Due
+PHC-0083,2026-06-02,55,Female,Village E,Anaemia,New,Yes,No,Up to date
+PHC-0220,2026-06-02,27,Male,Village D,Anaemia,Follow-up,No,Yes,Not applicable
+PHC-0111,2026-06-04,50,Male,Village A,Fever,New,No,Yes,Not applicable
+PHC-0048,2026-06-05,56,Male,Village E,Respiratory Infection,Follow-up,No,Yes,Not applicable
+PHC-0184,2026-06-06,55,Female,Village D,Diabetes,Follow-up,No,Yes,Due
+PHC-0016,2026-06-07,31,Male,Village A,Respiratory Infection,New,No,Yes,Not applicable
+PHC-0050,2026-06-08,26,Female,Village A,Respiratory Infection,New,No,Yes,Up to date
+PHC-0140,2026-06-08,45,Female,Village B,Skin Infection,Follow-up,Yes,Yes,Not applicable
+PHC-0180,2026-06-08,70,Female,Village A,Diabetes,New,No,Yes,Up to date
+PHC-0205,2026-06-10,21,Male,Village E,Fever,Follow-up,No,No,Due
+PHC-0009,2026-06-11,9,Female,Village E,Diabetes,Follow-up,Yes,Yes,Due
+PHC-0191,2026-06-13,9,Male,Village C,Hypertension,Follow-up,Yes,Yes,Not applicable
+PHC-0132,2026-06-14,9,Female,Village E,Hypertension,Follow-up,No,No,Not applicable
+PHC-0226,2026-06-14,8,Male,Village A,Respiratory Infection,New,Yes,No,Up to date
+PHC-0142,2026-06-16,73,Male,Village A,Anaemia,New,Yes,Yes,Up to date
+PHC-0127,2026-06-18,77,Female,Village B,Anaemia,New,No,Yes,Up to date
+PHC-0046,2026-06-19,85,Male,Village C,Hypertension,Follow-up,No,Yes,Not applicable
+PHC-0103,2026-06-19,57,Female,Village D,Anaemia,New,Yes,Yes,Not applicable
+PHC-0181,2026-06-19,48,Female,Village D,Respiratory Infection,Follow-up,No,Yes,Up to date
+PHC-0092,2026-06-20,14,Male,Village C,Respiratory Infection,Follow-up,No,Yes,Due
+PHC-0178,2026-06-20,46,Male,Village B,Fever,Follow-up,No,Yes,Up to date
+PHC-0004,2026-06-22,49,Female,Village C,Fever,Follow-up,Yes,Yes,Not applicable
+PHC-0069,2026-06-24,54,Male,Village A,Fever,Follow-up,No,Yes,Due
+PHC-0099,2026-06-24,65,Female,Village A,Skin Infection,Follow-up,No,Yes,Not applicable
+PHC-0035,2026-06-25,82,Male,Village E,Fever,Follow-up,No,No,Up to date
+PHC-0064,2026-06-29,9,Male,Village A,Respiratory Infection,New,Yes,Yes,Up to date
+PHC-0175,2026-06-30,54,Female,Village A,Respiratory Infection,Follow-up,Yes,No,Not applicable
+PHC-0011,2026-07-05,18,Male,Village A,Fever,New,Yes,Yes,Up to date
+PHC-0162,2026-07-05,28,Female,Village D,Respiratory Infection,New,Yes,No,Up to date
+PHC-0187,2026-07-07,73,Female,Village B,Respiratory Infection,Follow-up,No,Yes,Up to date
+PHC-0208,2026-07-07,47,Female,Village A,Diarrhoea,New,No,Yes,Up to date
+PHC-0119,2026-07-08,34,Male,Village C,Diarrhoea,New,Yes,Yes,Not applicable
+PHC-0136,2026-07-10,72,Female,Village E,Anaemia,Follow-up,Yes,Yes,Not applicable
+PHC-0135,2026-07-11,61,Female,Village A,Skin Infection,New,No,Yes,Not applicable
+PHC-0210,2026-07-11,44,Male,Village C,Anaemia,New,Yes,Yes,Due
+PHC-0236,2026-07-11,71,Male,Village E,Diabetes,New,Yes,Yes,Not applicable
+PHC-0105,2026-07-14,81,Male,Village D,Skin Infection,New,Yes,Yes,Not applicable
+PHC-0102,2026-07-15,85,Male,Village B,Respiratory Infection,Follow-up,Yes,Yes,Not applicable
+PHC-0155,2026-07-16,71,Male,Village A,Diabetes,Follow-up,Yes,Yes,Due
+PHC-0159,2026-07-17,85,Male,Village E,Respiratory Infection,New,No,Yes,Not applicable
+PHC-0209,2026-07-17,71,Female,Village E,Diabetes,New,Yes,No,Due
+PHC-0058,2026-07-19,75,Male,Village A,Skin Infection,Follow-up,No,Yes,Due
+PHC-0118,2026-07-23,72,Female,Village D,Skin Infection,New,No,Yes,Due
+PHC-0043,2026-07-24,69,Female,Village A,Diarrhoea,New,No,Yes,Due
+PHC-0029,2026-07-26,73,Female,Village E,Fever,New,Yes,Yes,Not applicable
+PHC-0075,2026-07-27,40,Male,Village C,Diarrhoea,Follow-up,No,Yes,Not applicable
+PHC-0074,2026-07-28,31,Male,Village D,Diabetes,Follow-up,Yes,Yes,Up to date
+PHC-0158,2026-07-29,77,Female,Village C,Anaemia,New,No,Yes,Not applicable
+PHC-0040,2026-07-31,43,Male,Village D,Fever,New,No,Yes,Not applicable
+PHC-0134,2026-07-31,59,Female,Village A,Respiratory Infection,Follow-up,No,Yes,Due
+PHC-0227,2026-08-02,23,Male,Village A,Anaemia,Follow-up,No,Yes,Not applicable
+PHC-0012,2026-08-05,50,Female,Village D,Hypertension,Follow-up,Yes,Yes,Up to date
+PHC-0137,2026-08-05,7,Male,Village E,Anaemia,Follow-up,No,Yes,Not applicable
+PHC-0022,2026-08-09,53,Female,Village A,Respiratory Infection,New,Yes,Yes,Due
+PHC-0183,2026-08-09,24,Male,Village C,Hypertension,New,Yes,Yes,Due
+PHC-0089,2026-08-13,6,Male,Village C,Fever,Follow-up,Yes,Yes,Not applicable
+PHC-0157,2026-08-13,68,Male,Village B,Skin Infection,Follow-up,No,No,Due
+PHC-0091,2026-08-15,24,Other,Village D,Skin Infection,Follow-up,Yes,Yes,Due
+PHC-0172,2026-08-18,11,Female,Village B,Hypertension,New,No,Yes,Due
+PHC-0085,2026-08-19,61,Female,Village B,Diarrhoea,Follow-up,No,Yes,Due
+PHC-0051,2026-08-22,81,Male,Village D,Diabetes,Follow-up,No,Yes,Not applicable
+PHC-0097,2026-08-25,83,Male,Village D,Skin Infection,Follow-up,No,Yes,Due
+PHC-0154,2026-08-25,8,Female,Village C,Diabetes,New,Yes,Yes,Not applicable
+PHC-0202,2026-08-26,78,Female,Village C,Fever,Follow-up,No,Yes,Due
+PHC-0195,2026-08-27,45,Female,Village E,Diarrhoea,New,Yes,Yes,Up to date
+PHC-0153,2026-08-29,39,Male,Village E,Diabetes,New,No,Yes,Due
+PHC-0098,2026-08-30,71,Female,Village B,Respiratory Infection,New,Yes,Yes,Due
+PHC-0217,2026-08-30,8,Male,Village E,Anaemia,New,No,No,Due
+PHC-0080,2026-09-03,24,Male,Village C,Diabetes,Follow-up,Yes,Yes,Due
+PHC-0194,2026-09-03,53,Male,Village A,Diabetes,New,No,Yes,Due
+PHC-0215,2026-09-03,81,Male,Village D,Fever,New,Yes,Yes,Not applicable
+PHC-0201,2026-09-05,52,Female,Village A,Respiratory Infection,New,Yes,Yes,Due
+PHC-0060,2026-09-06,44,Male,Village D,Fever,New,No,No,Not applicable
+PHC-0100,2026-09-08,58,Male,Village C,Anaemia,Follow-up,No,Yes,Due
+PHC-0081,2026-09-09,81,Male,Village B,Fever,New,No,Yes,Up to date
+PHC-0190,2026-09-09,18,Male,Village D,Fever,New,No,No,Not applicable
+PHC-0152,2026-09-10,73,Male,Village D,Diabetes,Follow-up,No,Yes,Up to date
+PHC-0207,2026-09-11,84,Male,Village C,Hypertension,New,Yes,Yes,Due
+PHC-0182,2026-09-12,48,Male,Village E,Diarrhoea,Follow-up,Yes,Yes,Up to date
+PHC-0189,2026-09-13,72,Female,Village C,Diabetes,Follow-up,Yes,No,Due
+PHC-0156,2026-09-14,8,Female,Village C,Fever,New,Yes,Yes,Not applicable
+PHC-0211,2026-09-14,5,Female,Village C,Fever,Follow-up,No,Yes,Not applicable
+PHC-0054,2026-09-16,71,Female,Village B,Diabetes,Follow-up,No,Yes,Up to date
+PHC-0176,2026-09-17,65,Male,Village D,Anaemia,Follow-up,Yes,Yes,Due
+PHC-0203,2026-09-21,41,Female,Village A,Hypertension,Follow-up,No,Yes,Up to date
+PHC-0218,2026-09-27,23,Female,Village E,Respiratory Infection,Follow-up,No,Yes,Not applicable
+PHC-0028,2026-09-29,66,Female,Village B,Fever,New,Yes,Yes,Up to date
+PHC-0213,2026-09-30,73,Female,Village A,Diabetes,Follow-up,No,Yes,Due
+PHC-0061,2026-10-01,51,Male,Village A,Fever,New,No,Yes,Due
+PHC-0198,2026-10-01,83,Female,Village E,Fever,New,Yes,Yes,Not applicable
+PHC-0013,2026-10-02,83,Female,Village C,Diarrhoea,Follow-up,Yes,Yes,Not applicable
+PHC-0015,2026-10-04,68,Male,Village E,Skin Infection,Follow-up,No,Yes,Due
+PHC-0021,2026-10-04,74,Male,Village B,Fever,Follow-up,No,Yes,Up to date
+PHC-0116,2026-10-04,47,Male,Village C,Anaemia,New,No,No,Due
+PHC-0094,2026-10-05,7,Female,Village C,Diabetes,Follow-up,No,Yes,Up to date
+PHC-0229,2026-10-06,18,Male,Village D,Diabetes,Follow-up,Yes,Yes,Due
+PHC-0110,2026-10-07,57,Male,Village E,Fever,Follow-up,No,Yes,Due
+PHC-0076,2026-10-09,59,Female,Village C,Respiratory Infection,New,Yes,Yes,Due
+PHC-0093,2026-10-09,12,Female,Village C,Fever,New,No,Yes,Up to date
+PHC-0037,2026-10-10,72,Female,Village A,Diarrhoea,New,Yes,Yes,Not applicable
+PHC-0038,2026-10-10,17,Female,Village C,Fever,New,No,Yes,Up to date
+PHC-0079,2026-10-11,17,Male,Village D,Respiratory Infection,New,Yes,Yes,Due
+PHC-0120,2026-10-15,79,Female,Village A,Respiratory Infection,Follow-up,No,Yes,Up to date
+PHC-0240,2026-10-16,60,Male,Village C,Fever,New,No,Yes,Up to date
+PHC-0030,2026-10-17,34,Female,Village C,Diabetes,New,No,Yes,Not applicable
+PHC-0108,2026-10-17,24,Female,Village A,Diarrhoea,Follow-up,Yes,Yes,Not applicable
+PHC-0072,2026-10-19,49,Female,Village D,Hypertension,Follow-up,Yes,Yes,Due
+PHC-0088,2026-10-19,57,Female,Village C,Skin Infection,Follow-up,No,Yes,Due
+PHC-0139,2026-10-21,55,Male,Village E,Respiratory Infection,New,No,Yes,Due
+PHC-0188,2026-10-21,47,Female,Village C,Fever,New,Yes,Yes,Up to date
+PHC-0067,2026-10-22,49,Female,Village B,Diarrhoea,New,Yes,Yes,Due
+PHC-0090,2026-10-22,3,Other,Village C,Hypertension,New,Yes,Yes,Not applicable
+PHC-0214,2026-10-26,81,Female,Village D,Respiratory Infection,Follow-up,Yes,Yes,Not applicable
+PHC-0239,2026-10-26,66,Female,Village A,Diabetes,Follow-up,Yes,Yes,Due
+PHC-0071,2026-10-31,32,Male,Village A,Respiratory Infection,Follow-up,No,Yes,Due
+PHC-0130,2026-10-31,65,Female,Village E,Fever,New,No,Yes,Up to date
+PHC-0174,2026-11-02,81,Male,Village B,Diabetes,New,No,Yes,Not applicable
+PHC-0145,2026-11-03,27,Female,Village B,Fever,New,No,Yes,Up to date
+PHC-0068,2026-11-04,73,Male,Village C,Anaemia,Follow-up,No,Yes,Not applicable
+PHC-0199,2026-11-06,73,Female,Village A,Respiratory Infection,New,Yes,No,Not applicable
+PHC-0185,2026-11-11,36,Male,Village A,Skin Infection,New,No,Yes,Not applicable
+PHC-0114,2026-11-14,85,Male,Village B,Respiratory Infection,New,Yes,Yes,Due
+PHC-0065,2026-11-15,17,Female,Village A,Fever,New,No,Yes,Due
+PHC-0084,2026-11-17,85,Female,Village B,Fever,New,Yes,Yes,Due
+PHC-0055,2026-11-23,67,Female,Village B,Respiratory Infection,Follow-up,No,Yes,Due
+PHC-0192,2026-11-23,47,Male,Village A,Fever,New,Yes,Yes,Due
+PHC-0001,2026-11-24,36,Female,Village B,Fever,New,Yes,Yes,Up to date
+PHC-0010,2026-11-26,34,Female,Village E,Diabetes,Follow-up,No,No,Due
+PHC-0161,2026-11-26,17,Male,Village E,Anaemia,New,No,Yes,Up to date
+PHC-0219,2026-11-26,34,Male,Village B,Anaemia,New,No,Yes,Up to date
+PHC-0031,2026-11-27,41,Male,Village A,Respiratory Infection,New,No,Yes,Not applicable
+PHC-0087,2026-11-28,35,Male,Village A,Fever,New,Yes,Yes,Not applicable
+PHC-0171,2026-11-29,19,Female,Village C,Respiratory Infection,Follow-up,Yes,Yes,Due
